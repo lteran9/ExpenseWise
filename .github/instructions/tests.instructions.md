@@ -6,6 +6,7 @@ applyTo: "src/Tests/**/*.cs"
 # Testing Guidelines (src/Tests/)
 
 The solution uses xUnit, AutoFixture (`AutoFixture.Xunit2`), and Moq (`AutoMoq`) for fast, decoupled unit testing.
+For generating regression tests, also follow the [generate regression tests skill](../skills/generate-regression-tests/SKILL.md).
 
 ## 1. Project Organization
 

@@ -6,6 +6,7 @@ applyTo: "src/Presentation/Api/**/*.cs"
 # API Controller Guidelines (src/Presentation/Api)
 
 Controllers in `src/Presentation/Api` are thin presentation adapters that delegate application logic to MediatR handlers.
+For scaffolding a new endpoint, also follow the [add API endpoint skill](../skills/add-api-endpoint/SKILL.md).
 
 ## 1. Controller Design Rules
 

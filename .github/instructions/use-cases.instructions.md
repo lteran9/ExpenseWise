@@ -6,6 +6,7 @@ applyTo: "src/Application/UseCases/**/*.cs"
 # Use Case Guidelines (src/Application/UseCases)
 
 All application logic in ExpenseWise is encapsulated inside vertical slices within `src/Application/UseCases`.
+For scaffolding a new vertical slice, also follow the [create use case skill](../skills/create-usecase/SKILL.md).
 
 ## 1. Structure of a Use Case
 
